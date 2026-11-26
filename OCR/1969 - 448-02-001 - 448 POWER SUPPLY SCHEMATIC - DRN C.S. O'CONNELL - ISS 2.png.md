@@ -40,7 +40,7 @@ Wiki page: [M448](../../../../PAGES/M448.md)
 - **Title block:** (178, 37)–(403, 67) mm: DRN C.S,0 CONNELL · WARD BECK _ SYSTEMS · DATE JAN-69 · 448 POWER SUPPLY · CHKD · Kn{
 - **Wiring (first pass):** 86 connected wire groups from 378 runs, 1 dotted junctions; labelled ends: 268 mm → ANGLe, SCHEMATIC, 02, 0oi; 264 mm → MDA942-4, c2, [500/35; 224 mm → MDA942-4, Izsoo/io0, R3, sw; 223 mm → TBZ, 20, {i0, Sw; 178 mm → TOLs
 
-Every curve, box, word and wire group: [1969 - 448-02-001 - 448 POWER SUPPLY SCHEMATIC - DRN C.S. O'CONNELL - ISS 2 (traced).json](../SCHEMATICS/1969%20-%20448-02-001%20-%20448%20POWER%20SUPPLY%20SCHEMATIC%20-%20DRN%20C.S.%20O%27CONNELL%20-%20ISS%202%20(traced).json) (the CAD file: `1969 - 448-02-001 - 448 POWER SUPPLY SCHEMATIC - DRN C.S. O'CONNELL - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1969 - 448-02-001 - 448 POWER SUPPLY SCHEMATIC - DRN C.S. O'CONNELL - ISS 2 (traced).json](../SCHEMATICS/1969%20-%20448-02-001%20-%20448%20POWER%20SUPPLY%20SCHEMATIC%20-%20DRN%20C.S.%20O%27CONNELL%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1969 - 448-02-001 - 448 POWER SUPPLY SCHEMATIC - DRN C.S. O'CONNELL - ISS 2 (traced).dxf`).
 
 ## Full text
 
