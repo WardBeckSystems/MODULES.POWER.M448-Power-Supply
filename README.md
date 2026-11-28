@@ -1,6 +1,6 @@
 # M448 Power Supply · Power
 
-Ward-Beck Systems M448, 1969|2. Wiki page: [M448 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M448.html)
+Ward-Beck Systems M448, 1969|2. Wiki page: [M448 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.POWER.M448-Power-Supply/)
 
 | Folder | What is in it | Files |
 |---|---|---|

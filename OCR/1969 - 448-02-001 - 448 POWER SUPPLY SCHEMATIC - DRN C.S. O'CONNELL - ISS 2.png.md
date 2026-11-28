@@ -1,5 +1,5 @@
 # 1969 - 448-02-001 - 448 POWER SUPPLY SCHEMATIC - DRN C.S. O'CONNELL - ISS 2.png
-Wiki page: [M448](../../../../PAGES/M448.md)
+Wiki page: [M448](../)
 
 
 - **Year:** 1969 (title block date)
